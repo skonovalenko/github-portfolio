@@ -10,14 +10,12 @@ currently exploring website dev with **Astro.js** & **Next.js**
 
 </div>
 
----
 
 ## Currently
 
 - 🔨 building websites with **Astro.js** & **Next.js**
 - 💼 frontend engineer **Route38**
 
----
 
 ## Tech Stack
 
@@ -39,7 +37,6 @@ currently exploring website dev with **Astro.js** & **Next.js**
 ![GraphQL](https://img.shields.io/badge/GraphQL-fbcfe8?style=flat-square&logo=graphql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-fbcfe8?style=flat-square&logo=docker&logoColor=white)
 
----
 
 ## Projects
 
@@ -52,7 +49,6 @@ Built with Astro.js.
 **[Equibasis](https://equibasis.com)** — equestrian riding school website
 Booking, pricing, horses, and blog for a school in Valencia, Spain.
 
----
 
 ## Experience
 
@@ -61,5 +57,3 @@ Redesigned system UI from Figma using AntD, TanStack Query, Tailwind. Fixed back
 
 **Full Stack Engineer** @ Scrimmage *(May 2023 – Jul 2025)*
 React/TypeScript UIs, NestJS APIs, Kafka event workflows, PostgreSQL/TypeORM data modeling.
-
----
