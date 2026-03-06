@@ -1,0 +1,14 @@
+# CV / personal documents
+*.pdf
+
+# JetBrains IDE
+.idea/
+
+# Claude Code local config
+.claude/
+
+# Playwright MCP logs
+.playwright-mcp/
+
+# Local notes
+CLAUDE.md
