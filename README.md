@@ -12,17 +12,14 @@ currently exploring website dev with **Astro.js** & **Next.js**
 
 ---
 
-## currently
+## Currently
 
 - 🔨 building websites with **Astro.js** & **Next.js**
-- 💼 frontend engineer @ **Route38**
-- 🌱 deepening knowledge in **Three.js** & web animations
+- 💼 frontend engineer **Route38**
 
 ---
 
-## stack
-
-**frontend**
+## Tech Stack
 
 ![React](https://img.shields.io/badge/React-f9a8d4?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-f9a8d4?style=flat-square&logo=next.js&logoColor=white)
@@ -34,7 +31,6 @@ currently exploring website dev with **Astro.js** & **Next.js**
 ![AntD](https://img.shields.io/badge/Ant_Design-f9a8d4?style=flat-square&logo=antdesign&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-f9a8d4?style=flat-square&logo=reactquery&logoColor=white)
 
-**backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-fbcfe8?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-fbcfe8?style=flat-square&logo=nestjs&logoColor=white)
@@ -45,20 +41,20 @@ currently exploring website dev with **Astro.js** & **Next.js**
 
 ---
 
-## projects
+## Projects
 
 **[svittiko](https://hello-kitty-eta.vercel.app/)** — 3D character collection built with Three.js
 Hello Kitty, Tigger, Otter — each figure handcrafted from geometric primitives. No textures, no external models, just code.
 
-**[padel camp](https://padel-camp.vercel.app/)** — landing page for a Ukrainian padel community
+**[Padel Camp](https://padel-camp.vercel.app/)** — landing page for a Ukrainian padel community
 Built with Astro.js.
 
-**[equibasis](https://equibasis.com)** — equestrian riding school website
-Booking, pricing, horses, and blog for a school in Valencia, Spain. Physics-based riding methodology.
+**[Equibasis](https://equibasis.com)** — equestrian riding school website
+Booking, pricing, horses, and blog for a school in Valencia, Spain.
 
 ---
 
-## experience
+## Experience
 
 **Full Stack Engineer** @ Route38 *(Aug 2025 – present)*
 Redesigned system UI from Figma using AntD, TanStack Query, Tailwind. Fixed backend integration issues in Laravel.
@@ -67,10 +63,3 @@ Redesigned system UI from Figma using AntD, TanStack Query, Tailwind. Fixed back
 React/TypeScript UIs, NestJS APIs, Kafka event workflows, PostgreSQL/TypeORM data modeling.
 
 ---
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=svittiko&show_icons=true&bg_color=fff0f5&title_color=ec4899&text_color=be185d&icon_color=f9a8d4&border_color=fbcfe8)](https://github.com/svittiko)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=svittiko&layout=compact&bg_color=fff0f5&title_color=ec4899&text_color=be185d&border_color=fbcfe8)](https://github.com/svittiko)
-
-</div>
