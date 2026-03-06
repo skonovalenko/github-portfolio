@@ -13,8 +13,8 @@ currently exploring website dev with **Astro.js** & **Next.js**
 
 ## Currently
 
-- 🔨 building websites with **Astro.js** & **Next.js**
-- 💼 frontend engineer **Route38**
+- 🔨 designing and building websites with **Astro.js** & **Next.js**
+- 💼 full-stack engineer **Route38**
 
 
 ## Tech Stack
